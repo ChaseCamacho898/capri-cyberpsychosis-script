@@ -1,0 +1,7 @@
+{
+  "package": "capri-cyberpsychosis-script",
+  "target": "(CAPRI) CYBERPSYCHOSIS",
+  "version": "v2.8.2",
+  "arch": "x86_64",
+  "salt": "ec13bc"
+}
